@@ -1,0 +1,1 @@
+Welcome to the temakit wiki! Wordpress and blogger templates. http://www.temakit.com/
